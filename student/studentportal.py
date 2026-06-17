@@ -10,7 +10,7 @@ def connectdb():
         conn=mysql.connector.connect(
             host="127.0.0.1",
             user="root",
-            password="your password",
+            password="your_password",
             database="student_portal"
         )
         return conn

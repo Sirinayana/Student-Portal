@@ -1,23 +1,22 @@
-# Student Portfolio System
+# Student Registration Portal
 
 ## Overview
 
-The Student Portfolio System is a Python and MySQL based application for managing student records and profile images. It supports CRUD operations, database integration, file handling, input validation, and exception handling.
+The Student Registration Portal is a Python and MySQL based application that manages student records and profile images. The system supports student registration, record management, image storage and retrieval, and database operations through a menu-driven interface.
 
 ---
 
 ## Features
 
 * Student Registration
-* View Student Details
-* Search Student Records
+* View All Students
+* Search Student by ID
 * Update Student Information
 * Delete Student Records
-* Store and Retrieve Student Profile Images
+* Store and Restore Profile Images
 * MySQL Database Integration
 * Input Validation
 * Exception Handling
-* Menu-Driven Interface
 
 ---
 
@@ -27,81 +26,50 @@ The Student Portfolio System is a Python and MySQL based application for managin
 * MySQL
 * MySQL Connector for Python
 * File Handling
+* Base64 Encoding and Decoding
 * Regular Expressions (Regex)
-* Exception Handling
+* Git & GitHub
 
 ---
 
 ## Project Structure
 
 ```text
-STUDENTPROTOFILO/
+StudentProtofilo/
 │
-├── studentprotofilo.py
+├── studentportal.py
 ├── README.md
 ├── requirements.txt
 ├── .gitignore
 │
-├── student/
-│   └── Student Images
-│
-└── screenshots/
+└── student/
 ```
 
 ---
 
 ## Installation
 
-### Install Required Packages
-
 ```bash
 pip install -r requirements.txt
-```
-
-### Run the Application
-
-```bash
-python studentprotofilo.py
+python studentportal.py
 ```
 
 ---
 
 ## Database Setup
 
-Create a MySQL database before running the application.
-
 ```sql
-CREATE DATABASE student_portfolio;
+CREATE DATABASE student_portal;
 ```
 
-Update the database credentials in the Python file according to your MySQL configuration.
-
----
-
-## Screenshots
-
-### Main Menu
-
-(Add Screenshot)
-
-### Student Registration
-
-(Add Screenshot)
-
-### Student Search
-
-(Add Screenshot)
-
-### Database Records
-
-(Add Screenshot)
+Update the database credentials in the Python file according to your local MySQL configuration.
 
 ---
 
 ## Key Concepts Demonstrated
 
 * CRUD Operations
-* Database Connectivity
+* Python Database Connectivity (PDBC)
 * SQL Queries
 * File Handling
 * Image Storage and Retrieval
