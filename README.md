@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Student Registration Portal
 
 ## Overview
@@ -92,3 +93,6 @@ Update the database credentials in the Python file according to your local MySQL
 **Srinayana Peddapalli**
 
 Aspiring Python Developer | AI Enthusiast
+=======
+# Student-Portal
+>>>>>>> 19ac9db3e364cf8e9f717d06216d9733e2975edc
