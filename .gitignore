@@ -1,4 +1,4 @@
-pdbcenv/
 __pycache__/
 *.pyc
-.vscode/
+.env
+restored_student_*.jpg
